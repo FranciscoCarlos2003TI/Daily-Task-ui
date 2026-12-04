@@ -9,7 +9,7 @@
     "setup": "node scripts/setup.js"
   },
   "engines": {
-    "node":  "20.x"
+    "node":  "26.x"
   },
   "dependencies": {
     "cors": "^2.8.5",
